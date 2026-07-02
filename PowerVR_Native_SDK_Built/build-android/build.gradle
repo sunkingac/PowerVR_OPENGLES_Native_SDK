@@ -1,0 +1,92 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+buildscript {
+    repositories {
+        if (project.hasProperty('GRADLE_DEPS_PROXY_URL')) {
+            maven {
+                url "$GRADLE_DEPS_PROXY_URL"
+            }
+        }
+        else {
+            google()
+            mavenCentral()
+        }
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.13.0'
+
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+    }
+}
+
+allprojects {
+    repositories {
+        if (project.hasProperty('GRADLE_DEPS_PROXY_URL')) {
+            maven {
+                url "$GRADLE_DEPS_PROXY_URL"
+            }
+        }
+        else {
+            google()
+            mavenCentral()
+        }
+    }
+}
+
+// Definitive, centralized fix for the native build race condition.
+gradle.projectsEvaluated {
+    rootProject.allprojects { project ->
+        def isApp = project.plugins.hasPlugin('com.android.application')
+        def isLib = project.plugins.hasPlugin('com.android.library')
+
+        // Check if it's a native Android project (app or library) that uses CMake.
+        if ((isApp || isLib) && project.android.externalNativeBuild.cmake.path != null) {
+
+            // Get all project dependencies from 'implementation' and 'api' configurations.
+            def dependencies = []
+            def implDeps = project.configurations.findByName("implementation")?.getDependencies()?.withType(org.gradle.api.artifacts.ProjectDependency)
+            if (implDeps) dependencies.addAll(implDeps)
+
+            def apiDeps = project.configurations.findByName("api")?.getDependencies()?.withType(org.gradle.api.artifacts.ProjectDependency)
+            if (apiDeps) dependencies.addAll(apiDeps)
+
+            if (!dependencies.isEmpty()) {
+                project.tasks.matching { it.name.startsWith('configureCMake') }.configureEach { configureTask ->
+                    def suffix = configureTask.name.substring('configureCMake'.length())
+                    
+                    dependencies.each { dep ->
+                        def depProject = dep.dependencyProject
+                        def isNativeDependency = (depProject.plugins.hasPlugin('com.android.application') || depProject.plugins.hasPlugin('com.android.library')) &&
+                                depProject.android.externalNativeBuild.cmake.path != null
+                        
+                        if (isNativeDependency) {
+                            def depTaskName = "configureCMake${suffix}"
+                            configureTask.dependsOn("${depProject.path}:${depTaskName}")
+                        }
+                    }
+                }
+                
+                project.tasks.matching { it.name.startsWith('buildCMake') }.configureEach { buildTask ->
+                    // extract variant name (Debug or RelWithDebInfo)
+                    def variantName = ""
+                    if (buildTask.name.contains("Debug")) variantName = "Debug"
+                    else if (buildTask.name.contains("RelWithDebInfo")) variantName = "RelWithDebInfo"
+                    else if (buildTask.name.contains("Release")) variantName = "Release"
+                    
+                    if (variantName != "") {
+                        dependencies.each { dep ->
+                            def depProject = dep.dependencyProject
+                            def isNativeDependency = (depProject.plugins.hasPlugin('com.android.application') || depProject.plugins.hasPlugin('com.android.library')) &&
+                                    depProject.android.externalNativeBuild.cmake.path != null
+                            
+                            if (isNativeDependency) {
+                                def depTaskName = "assemble${variantName}"
+                                buildTask.dependsOn("${depProject.path}:${depTaskName}")
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

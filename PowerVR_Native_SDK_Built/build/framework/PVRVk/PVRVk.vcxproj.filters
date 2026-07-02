@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\AccelerationStructureVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\BufferVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\CommandBufferVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\CommandPoolVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DebugReportCallbackVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DebugUtilsMessengerVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DebugUtilsVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DescriptorSetVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DeviceVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DisplayModeVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DisplayVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\EventVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ExtensionsVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\FenceVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\FramebufferVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ImageVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\InstanceVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\LayersVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PhysicalDeviceVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PipelineLayoutVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\QueryPoolVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\QueueVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\RenderPassVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SamplerVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SemaphoreVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ShaderModuleVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SurfaceVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SwapchainVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\TimelineSemaphoreVk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\VulkanBase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\AccelerationStructureVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ApiObjectsVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\BufferVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\CommandBufferVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\CommandPoolVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ComputePipelineVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\CommonHelpers.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DebugReportCallbackVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DebugUtilsMessengerVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DebugUtilsVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DescriptorSetVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DeviceMemoryVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DeviceVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DisplayModeVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\DisplayVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\EventVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ExtensionsVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\FenceVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ForwardDecObjectsVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\FramebufferVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\GraphicsPipelineVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\HeadersVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ImageVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\InstanceVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\LayersVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\MemoryBarrierVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PhysicalDeviceVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PipelineCacheVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PipelineConfigVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PipelineLayoutVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PipelineVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PopulateCreateInfoVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PVRVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\pvrvk_vulkan_sc_minimal_wrapper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\pvrvk_vulkan_wrapper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\PVRVkObjectBaseVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\QueryPoolVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\QueueVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\RaytracingPipelineVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\RenderPassVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SamplerVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SemaphoreVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\ShaderModuleVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SurfaceVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\SwapchainVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\TimelineSemaphoreVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\TypesVk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\VulkanBase.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\include\pvr_openlib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\include\vk_bindings.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\include\vk_bindings_helper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\framework\PVRVk\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{5BCA8463-96CA-3DD1-B7EE-6FB4744CAF61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{3BC6F833-E796-3FC7-9680-390E82DF822B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

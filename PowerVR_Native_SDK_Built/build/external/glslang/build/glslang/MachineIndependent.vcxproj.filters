@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\glslang_tab.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\attribute.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Constant.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\iomapper.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\InfoSink.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Initialize.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\IntermTraverse.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Intermediate.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\ParseContextBase.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\ParseHelper.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\PoolAlloc.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\RemoveTree.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Scan.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\ShaderLang.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\SpirvIntrinsics.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\SymbolTable.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Versions.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\intermOut.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\limits.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\linkValidate.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\parseConst.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\reflection.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\preprocessor\Pp.cpp">
+      <Filter>MachineIndependent\Preprocessor</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\preprocessor\PpAtom.cpp">
+      <Filter>MachineIndependent\Preprocessor</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\preprocessor\PpContext.cpp">
+      <Filter>MachineIndependent\Preprocessor</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\preprocessor\PpScanner.cpp">
+      <Filter>MachineIndependent\Preprocessor</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\preprocessor\PpTokens.cpp">
+      <Filter>MachineIndependent\Preprocessor</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\propagateNoContraction.cpp">
+      <Filter>MachineIndependent</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\attribute.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\glslang_tab.cpp.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\gl_types.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Initialize.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\iomapper.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\LiveTraverser.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\localintermediate.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\ParseHelper.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\reflection.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\RemoveTree.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Scan.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\ScanContext.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\SymbolTable.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\Versions.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\parseVersions.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\propagateNoContraction.h">
+      <Filter>MachineIndependent</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\preprocessor\PpContext.h">
+      <Filter>MachineIndependent\Preprocessor</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\preprocessor\PpTokens.h">
+      <Filter>MachineIndependent\Preprocessor</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\glslang.m4">
+      <Filter>MachineIndependent</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\glslang\MachineIndependent\glslang.y">
+      <Filter>MachineIndependent</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="MachineIndependent">
+      <UniqueIdentifier>{D48F7F6F-6AC2-3192-B7B3-C81BF304B688}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MachineIndependent\Preprocessor">
+      <UniqueIdentifier>{4F167B6E-0325-3CB5-A149-F8E69A4438B4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

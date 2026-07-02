@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\VulkanPostProcessing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\res\Windows\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\Downsample4x4FragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\Downsample4x4VertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\DualFilterDownSampleFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\DualFilterDownVertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\DualFilterUpSampleFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\DualFilterUpSampleMergedFinalPassFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\DualFilterUpVertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\TentFilterFirstUpSampleFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\TentFilterUpSampleFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\TentFilterUpSampleMergedFinalPassFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\TentFilterUpSampleVertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\FragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\KawaseFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\KawaseVertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\PostBloomFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\PostBloomVertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\VertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\SkyboxFragShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\SkyboxVertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\GaussianVertShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\GaussianBlurFragmentShader.fsh.template">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\LinearGaussianBlurVertexShader.vsh.template">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\LinearGaussianBlurFragmentShader.fsh.template">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\ComputeGaussianBlurHorizontalShader.csh.template">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\PostProcessing\ComputeGaussianBlurVerticalShader.csh.template">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Satyr\Satyr.pod">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Satyr\MarbleNormalMap.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Satyr\MarbleNormalMap_astc.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Satyr\Marble.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Satyr\Marble_astc.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Environments\satara_night_scale_0.305_rgb9e5.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Environments\satara_night_scale_0.305_rgb9e5_Irradiance.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Environments\pink_sunrise_rgb9e5.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Environments\pink_sunrise_rgb9e5_Irradiance.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Environments\signal_hill_sunrise_scale_0.312_rgb9e5.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\Environments\signal_hill_sunrise_scale_0.312_rgb9e5_Irradiance.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\Downsample4x4FragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\Downsample4x4VertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\DualFilterDownSampleFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\DualFilterDownVertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\DualFilterUpSampleFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\DualFilterUpSampleMergedFinalPassFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\DualFilterUpVertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\TentFilterFirstUpSampleFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\TentFilterUpSampleFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\TentFilterUpSampleMergedFinalPassFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\TentFilterUpSampleVertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\FragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\KawaseFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\KawaseVertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\PostBloomFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\PostBloomVertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\VertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\SkyboxFragShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\SkyboxVertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\GaussianVertShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="D:\OpenGLES_Code\Native_SDK\res\Windows\shared.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\cmake-resources\Resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{5BCA8463-96CA-3DD1-B7EE-6FB4744CAF61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{3BC6F833-E796-3FC7-9680-390E82DF822B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets">
+      <UniqueIdentifier>{CE4727AE-2B9D-330C-8F64-3C3E78ABF713}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders_generated">
+      <UniqueIdentifier>{81348CAC-0B28-36E6-A13A-B31B14E85D63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders_source">
+      <UniqueIdentifier>{245D03D9-F44E-3487-A1AD-A161A2E05609}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

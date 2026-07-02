@@ -1,0 +1,9 @@
+# CMake generation dependency list for this directory.
+D:/OpenGLES_Code/Native_SDK/build/external/glslang/GenericCodeGenConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/build/external/glslang/MachineIndependentConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/build/external/glslang/OGLCompilerConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/build/external/glslang/OSDependentConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/build/external/glslang/SPIRVConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/build/external/glslang/glslangConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/build/external/glslang/glslangValidatorConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/external/glslang/CMakeLists.txt

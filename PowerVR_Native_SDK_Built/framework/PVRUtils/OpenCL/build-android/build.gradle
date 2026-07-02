@@ -1,0 +1,99 @@
+apply plugin: 'com.android.library'
+
+def projectDependencies = ["PVRCore"]
+
+android {
+
+	namespace "com.powervr.PVRUtilsCL"
+	ndkVersion "29.0.14206865"
+	defaultConfig {
+		minSdkVersion 24
+		targetSdkVersion 33
+		compileSdkVersion 35
+		versionCode 1
+		versionName "1.0"
+		externalNativeBuild {
+			cmake {
+				cppFlags "-fexceptions"
+				arguments "-DANDROID_STL=c++_static", "-DPVR_PREBUILT_DEPENDENCIES=ON", "-DPVR_ENABLE_INSTALL=ON"
+			}
+		}
+		ndk
+		{
+			abiFilters "$ANDROID_ABI".replace(" ", "").split(",")
+		}
+	}
+	externalNativeBuild {
+		cmake {
+			path "../CMakeLists.txt"
+			version "3.22.1+"
+		}
+	}
+}
+
+// This block specifies dependencies required to build only the module itself
+dependencies {
+    // Dependency on local binaries
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation project(':PVRCore')
+    implementation project(':glm')
+    implementation project(':pugixml')
+}
+
+
+tasks.whenTaskAdded { task ->
+	// We add a dependency on all projects dependencies corresponding externalNativeBuild tasks
+	if (task.name.startsWith('generateJsonModel')) {
+		def flavor = task.name.substring('generateJsonModel'.length()) // generateJsonModelDebug -> Debug
+		projectDependencies.each {s -> task.dependsOn ":${s}:externalNativeBuild${flavor}" }
+	}
+
+	// We want to be able to build with the "assembleDebug" and "assembleRelease" commands on the entire SDK:
+	// We replace these tasks with basically dependencies on the native builds to generate the native library
+	if (task.name.startsWith('assemble') || task.name.startsWith('verify')) {
+		if (task.name.startsWith('assemble')){
+			tasks['assemble'].actions.clear()
+			tasks['assemble'].dependsOn.clear()
+			task.actions.clear() // For verify, this is dummy
+			task.dependsOn.clear()
+
+			def flavor = task.name.substring('assemble'.length())
+			tasks["assemble${flavor}"].dependsOn = ["externalNativeBuild${flavor}"]
+		}
+		else{
+			task.enabled = false
+		}
+	}
+}
+
+buildscript {
+	repositories {
+		if (project.hasProperty('GRADLE_DEPS_PROXY_URL')) {
+			maven {
+				url "$GRADLE_DEPS_PROXY_URL"
+			}
+		}
+		else {
+			google()
+			mavenCentral()
+		}
+	}
+	dependencies {
+		classpath 'com.android.tools.build:gradle:8.13.0'
+
+	}
+}
+
+allprojects {
+	repositories {
+		if (project.hasProperty('GRADLE_DEPS_PROXY_URL')) {
+			maven {
+				url "$GRADLE_DEPS_PROXY_URL"
+			}
+		}
+		else {
+			google()
+			mavenCentral()
+		}
+	}
+}

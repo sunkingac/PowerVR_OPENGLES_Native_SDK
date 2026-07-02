@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="AntiAliasing/OpenGLESAntiAliasing.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="629f07bb-0d13-3f0a-b8ef-855288e580e0">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="BinaryShaders/OpenGLESBinaryShaders.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="da496ff0-a31a-39b1-abd9-bbd3806d6701">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Bumpmap/OpenGLESBumpmap.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="96824865-d6f3-3f7a-878a-95fc35ccde27">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="DeferredShading/OpenGLESDeferredShading.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="bfa2b875-b7b0-39b1-9930-ff91ddf936cf">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="GameOfLife/OpenGLESGameOfLife.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0b8c494d-4c15-3390-abba-65706b442477">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="GaussianBlur/OpenGLESGaussianBlur.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="99705508-c627-35d7-9e20-6ed06887d3af">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="01_HelloAPI/OpenGLESHelloAPI.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="a2ed4041-3e5c-3362-a5df-16f1f18589cf">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="IMGFramebufferDownsample/OpenGLESIMGFramebufferDownsample.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="78ad4503-2f62-369c-9ec0-9ed47e67e935">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="IMGTextureFilterCubic/OpenGLESIMGTextureFilterCubic.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="ab9f5ade-8670-36e4-822f-1469f0e9735a">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="ImageBasedLighting/OpenGLESImageBasedLighting.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f6e67943-bba4-3654-9d38-92d98cbcbb87">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="05_IntroducingPVRCamera/OpenGLESIntroducingPVRCamera.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="895a7c57-f4f3-31c6-8529-1b92edf6c236">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCamera/PVRCamera.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="02_IntroducingPVRShell/OpenGLESIntroducingPVRShell.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="fef817c7-fc4f-33e1-94bd-a982be2930f9">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="03_IntroducingPVRUtils/OpenGLESIntroducingPVRUtils.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="bbce726f-034b-3c3c-8c6f-4cfa9d82c65c">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="04_IntroducingUIRenderer/OpenGLESIntroducingUIRenderer.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="35b680f5-6fef-3736-95b7-989e661832e3">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="LUTColorCorrection/OpenGLESLUTColorCorrection.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3a22911b-02ab-30d9-a2f8-6aeeb76f4392">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Multithreading/OpenGLESMultithreading.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="380b1aed-d078-33c4-8f24-0fdfbbea05e5">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="MultiviewVR/OpenGLESMultiviewVR.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="22214ca3-69a9-3681-b72d-af3ea0fe7a94">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="OpenCLExample/OpenGLESOpenCLExample.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7076aaf3-62c1-3267-9490-f3c211cafede">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="PVRScopeExample/OpenGLESPVRScopeExample.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0bb146a2-47bb-3f18-92af-d3eed4b73b45">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="PVRScopeRemote/OpenGLESPVRScopeRemote.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8d23b1ba-3c95-316d-892d-08eb4cd1146c">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="ParticleSystem/OpenGLESParticleSystem.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6cf5e54d-3a47-3b84-b18a-78028834d6ad">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="PostProcessing/OpenGLESPostProcessing.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="93ce8ae7-1a90-3ad6-9ea8-4f68d011d4fb">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Shadows/OpenGLESShadows.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="76dce4b3-133d-3ee3-9821-0044f8988a06">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Skinning/OpenGLESSkinning.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="c6e12cc9-2b40-36a1-8fd9-f3d00747bc25">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRAssets/PVRAssets.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="43de0d89-cb7f-36cc-b4aa-05456197f098">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRCamera/PVRCamera.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8365202a-3d38-3972-abfc-2f9270fd1faa">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRCore/PVRCore.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4d3040d4-f1cf-3d68-8f79-1893abffd57f">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRShell/PVRShell.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="59ac7bba-af59-3f6f-a9ad-ecd271351181">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="dfb98bb8-0203-3244-8500-2cac7f1774a4">
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../external/pugixml/source/pugixml.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8697706e-c0a6-311c-bf92-60c926da3753">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Folder Name="/CMakePredefinedTargets/">
+		<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="72a0ef76-fc48-308b-adf2-b71820faf83b" DefaultStartup="true">
+			<BuildDependency Project="AntiAliasing/OpenGLESAntiAliasing.vcxproj"/>
+			<BuildDependency Project="BinaryShaders/OpenGLESBinaryShaders.vcxproj"/>
+			<BuildDependency Project="Bumpmap/OpenGLESBumpmap.vcxproj"/>
+			<BuildDependency Project="DeferredShading/OpenGLESDeferredShading.vcxproj"/>
+			<BuildDependency Project="GameOfLife/OpenGLESGameOfLife.vcxproj"/>
+			<BuildDependency Project="GaussianBlur/OpenGLESGaussianBlur.vcxproj"/>
+			<BuildDependency Project="01_HelloAPI/OpenGLESHelloAPI.vcxproj"/>
+			<BuildDependency Project="IMGFramebufferDownsample/OpenGLESIMGFramebufferDownsample.vcxproj"/>
+			<BuildDependency Project="IMGTextureFilterCubic/OpenGLESIMGTextureFilterCubic.vcxproj"/>
+			<BuildDependency Project="ImageBasedLighting/OpenGLESImageBasedLighting.vcxproj"/>
+			<BuildDependency Project="05_IntroducingPVRCamera/OpenGLESIntroducingPVRCamera.vcxproj"/>
+			<BuildDependency Project="02_IntroducingPVRShell/OpenGLESIntroducingPVRShell.vcxproj"/>
+			<BuildDependency Project="03_IntroducingPVRUtils/OpenGLESIntroducingPVRUtils.vcxproj"/>
+			<BuildDependency Project="04_IntroducingUIRenderer/OpenGLESIntroducingUIRenderer.vcxproj"/>
+			<BuildDependency Project="LUTColorCorrection/OpenGLESLUTColorCorrection.vcxproj"/>
+			<BuildDependency Project="Multithreading/OpenGLESMultithreading.vcxproj"/>
+			<BuildDependency Project="MultiviewVR/OpenGLESMultiviewVR.vcxproj"/>
+			<BuildDependency Project="OpenCLExample/OpenGLESOpenCLExample.vcxproj"/>
+			<BuildDependency Project="PVRScopeExample/OpenGLESPVRScopeExample.vcxproj"/>
+			<BuildDependency Project="PVRScopeRemote/OpenGLESPVRScopeRemote.vcxproj"/>
+			<BuildDependency Project="ParticleSystem/OpenGLESParticleSystem.vcxproj"/>
+			<BuildDependency Project="PostProcessing/OpenGLESPostProcessing.vcxproj"/>
+			<BuildDependency Project="Shadows/OpenGLESShadows.vcxproj"/>
+			<BuildDependency Project="Skinning/OpenGLESSkinning.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="64e54f53-63a8-32f0-a969-4d6bb6c9f2d3">
+			<BuildDependency Project="ALL_BUILD.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="../../ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4e383245-1cd0-398e-96bb-eb5f648852f7"/>
+	</Folder>
+</Solution>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\StandAlone\StandAlone.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\StandAlone\DirStackFileIncluder.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\build\include\glslang\glsl_intrinsic_header.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\build\CMakeFiles\03148c47faf25a2ddd5ed626edf84a1b\glsl_intrinsic_header.h.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\external\glslang\source\StandAlone\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C4F92354-A0CD-3184-92CE-F371797C7444}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{775F60A5-383A-3542-BF6F-F8653B9AF12E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

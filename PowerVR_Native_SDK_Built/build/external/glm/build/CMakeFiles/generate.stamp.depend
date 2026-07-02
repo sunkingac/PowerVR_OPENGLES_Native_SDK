@@ -1,0 +1,11 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.3/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in
+C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeParseArguments.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/WriteBasicConfigVersionFile.cmake
+D:/OpenGLES_Code/Native_SDK/external/glm/source/CMakeLists.txt
+D:/OpenGLES_Code/Native_SDK/external/glm/source/cmake/CMakePackageConfigHelpers.cmake
+D:/OpenGLES_Code/Native_SDK/external/glm/source/cmake/GNUInstallDirs.cmake
+D:/OpenGLES_Code/Native_SDK/external/glm/source/cmake/glm.pc.in
+D:/OpenGLES_Code/Native_SDK/external/glm/source/cmake/glmBuildConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/external/glm/source/cmake/glmConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/external/glm/source/cmake_uninstall.cmake.in

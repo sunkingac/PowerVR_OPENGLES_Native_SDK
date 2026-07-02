@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\ExampleUI\VulkanExampleUI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\res\Windows\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\ExampleUI\ColShader.fsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\ExampleUI\ColShader.vsh">
+      <Filter>shaders_source</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\ExampleUI\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\container-corner.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\container-filler.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\container-vertical.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\container-horizontal.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\topbar.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\background.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\background_astc.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\clock-face.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\clock-face-small.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\hand.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\hand-small.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\battery.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\internet-web-browser.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\mail-message-new.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\network-wireless.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\office-calendar.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\weather-sun-cloud.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\weather-storm.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\weather-rain.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\text1.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\text2.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\text-weather.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\text-fri.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\text-sat.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\text-sun.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\text-mon.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\weather-sun-cloud-big.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\window-bottom.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\window-bottomcorner.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\window-side.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\window-top.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\window-topleft.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\window-topright.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\loremipsum.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\UI\vertical-bar.pvr">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\ExampleUI\ColShader.fsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\ExampleUI\ColShader.vsh.spv">
+      <Filter>shaders_generated</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="D:\OpenGLES_Code\Native_SDK\res\Windows\shared.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\ExampleUI\cmake-resources\Resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{5BCA8463-96CA-3DD1-B7EE-6FB4744CAF61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{3BC6F833-E796-3FC7-9680-390E82DF822B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets">
+      <UniqueIdentifier>{CE4727AE-2B9D-330C-8F64-3C3E78ABF713}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders_generated">
+      <UniqueIdentifier>{81348CAC-0B28-36E6-A13A-B31B14E85D63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders_source">
+      <UniqueIdentifier>{245D03D9-F44E-3487-A1AD-A161A2E05609}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

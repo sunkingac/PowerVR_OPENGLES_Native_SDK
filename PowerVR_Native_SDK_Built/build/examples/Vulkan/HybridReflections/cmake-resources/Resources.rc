@@ -1,0 +1,104 @@
+// Microsoft Visual C++ generated resource script.
+//
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        118
+#define _APS_NEXT_COMMAND_VALUE         40001
+#define _APS_NEXT_CONTROL_VALUE         1001
+#define _APS_NEXT_SYMED_VALUE           101
+#endif
+#endif
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef WIN32_LEAN_AND_MEAN
+#define WIN32_LEAN_AND_MEAN
+#endif
+#include "windows.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.K.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENG)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_UK
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+	"\r\n"
+	"\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""winres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RCDATA
+//
+/////////////////////////////////////////////////////////////////////////////
+brdfLUT.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\PBR\\brdfLUT.pvr"
+LancellottiChapel.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\LancellottiChapel.pvr"
+LancellottiChapel_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\LancellottiChapel_astc.pvr"
+LancellottiChapel_Irradiance.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\LancellottiChapel_Irradiance.pvr"
+LancellottiChapel_Prefiltered.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\LancellottiChapel_Prefiltered.pvr"
+Marble.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\Marble.pvr"
+Marble_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\Marble_astc.pvr"
+Reflections.POD RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\Reflections.POD"
+Alabaster.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\Alabaster.pvr"
+Alabaster_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\Alabaster_astc.pvr"
+Orange.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\Orange.pvr"
+Orange_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\Orange_astc.pvr"
+RoundTable.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\RoundTable.pvr"
+RoundTable_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\RoundTable_astc.pvr"
+RustGreen.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\RustGreen.pvr"
+RustGreen_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\RayTracingReflections\\RustGreen_astc.pvr"
+DeferredShadingFragmentShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\DeferredShadingFragmentShader.fsh.spv"
+ForwardShadingFragmentShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\ForwardShadingFragmentShader.fsh.spv"
+FullscreenQuadVertexShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\FullscreenQuadVertexShader.vsh.spv"
+GBufferFragmentShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\GBufferFragmentShader.fsh.spv"
+GBufferVertexShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\GBufferVertexShader.vsh.spv"
+RayTraceReflections.rchit.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\RayTraceReflections.rchit.spv"
+RayTraceReflections.rgen.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\RayTraceReflections.rgen.spv"
+RayTraceReflections.rmiss.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\RayTraceReflections.rmiss.spv"
+RayTraceShadows.rchit.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\RayTraceShadows.rchit.spv"
+RayTraceShadows.rmiss.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\RayTraceShadows.rmiss.spv"
+SkyboxFragmentShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\SkyboxFragmentShader.fsh.spv"
+SkyboxVertexShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\HybridReflections\\SkyboxVertexShader.vsh.spv"
+
+#endif    // English (United Kingdom) resources
+/////////////////////////////////////////////////////////////////////////////
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

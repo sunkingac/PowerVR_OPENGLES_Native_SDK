@@ -1,0 +1,99 @@
+// Microsoft Visual C++ generated resource script.
+//
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        118
+#define _APS_NEXT_COMMAND_VALUE         40001
+#define _APS_NEXT_CONTROL_VALUE         1001
+#define _APS_NEXT_SYMED_VALUE           101
+#endif
+#endif
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef WIN32_LEAN_AND_MEAN
+#define WIN32_LEAN_AND_MEAN
+#endif
+#include "windows.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.K.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENG)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_UK
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+	"\r\n"
+	"\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""winres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RCDATA
+//
+/////////////////////////////////////////////////////////////////////////////
+Balloon.pod RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Balloons\\Balloon.pod"
+BalloonTex.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Balloons\\BalloonTex.pvr"
+BalloonTex_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Balloons\\BalloonTex_astc.pvr"
+BalloonTex2.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Balloons\\BalloonTex2.pvr"
+BalloonTex2_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Balloons\\BalloonTex2_astc.pvr"
+SkyboxTex.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Balloons\\SkyboxTex.pvr"
+SkyboxTex_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Balloons\\SkyboxTex_astc.pvr"
+Satyr.pod RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\Satyr.pod"
+DefaultFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\DefaultFragShader.fsh.spv"
+DefaultVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\DefaultVertShader.vsh.spv"
+EffectChromaticDispersion.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectChromaticDispersion.fsh.spv"
+EffectChromaticDispersion.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectChromaticDispersion.vsh.spv"
+EffectReflectChromDispersion.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectReflectChromDispersion.fsh.spv"
+EffectReflectChromDispersion.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectReflectChromDispersion.vsh.spv"
+EffectReflectFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectReflectFragShader.fsh.spv"
+EffectReflectionRefraction.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectReflectionRefraction.fsh.spv"
+EffectReflectionRefraction.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectReflectionRefraction.vsh.spv"
+EffectReflectVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectReflectVertShader.vsh.spv"
+EffectRefractFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectRefractFragShader.fsh.spv"
+EffectRefractVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\EffectRefractVertShader.vsh.spv"
+ParaboloidVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\ParaboloidVertShader.vsh.spv"
+SkyboxFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\SkyboxFragShader.fsh.spv"
+SkyboxVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\Glass\\SkyboxVertShader.vsh.spv"
+
+#endif    // English (United Kingdom) resources
+/////////////////////////////////////////////////////////////////////////////
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

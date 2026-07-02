@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{72A0EF76-FC48-308B-ADF2-B71820FAF83B}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\OpenGLES\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\ZERO_CHECK.vcxproj">
+      <Project>{4E383245-1CD0-398E-96BB-EB5F648852F7}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\AntiAliasing\OpenGLESAntiAliasing.vcxproj">
+      <Project>{629F07BB-0D13-3F0A-B8EF-855288E580E0}</Project>
+      <Name>OpenGLESAntiAliasing</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\BinaryShaders\OpenGLESBinaryShaders.vcxproj">
+      <Project>{DA496FF0-A31A-39B1-ABD9-BBD3806D6701}</Project>
+      <Name>OpenGLESBinaryShaders</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\Bumpmap\OpenGLESBumpmap.vcxproj">
+      <Project>{96824865-D6F3-3F7A-878A-95FC35CCDE27}</Project>
+      <Name>OpenGLESBumpmap</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\DeferredShading\OpenGLESDeferredShading.vcxproj">
+      <Project>{BFA2B875-B7B0-39B1-9930-FF91DDF936CF}</Project>
+      <Name>OpenGLESDeferredShading</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\GameOfLife\OpenGLESGameOfLife.vcxproj">
+      <Project>{0B8C494D-4C15-3390-ABBA-65706B442477}</Project>
+      <Name>OpenGLESGameOfLife</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\GaussianBlur\OpenGLESGaussianBlur.vcxproj">
+      <Project>{99705508-C627-35D7-9E20-6ED06887D3AF}</Project>
+      <Name>OpenGLESGaussianBlur</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\01_HelloAPI\OpenGLESHelloAPI.vcxproj">
+      <Project>{A2ED4041-3E5C-3362-A5DF-16F1F18589CF}</Project>
+      <Name>OpenGLESHelloAPI</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\IMGFramebufferDownsample\OpenGLESIMGFramebufferDownsample.vcxproj">
+      <Project>{78AD4503-2F62-369C-9EC0-9ED47E67E935}</Project>
+      <Name>OpenGLESIMGFramebufferDownsample</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\IMGTextureFilterCubic\OpenGLESIMGTextureFilterCubic.vcxproj">
+      <Project>{AB9F5ADE-8670-36E4-822F-1469F0E9735A}</Project>
+      <Name>OpenGLESIMGTextureFilterCubic</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\ImageBasedLighting\OpenGLESImageBasedLighting.vcxproj">
+      <Project>{F6E67943-BBA4-3654-9D38-92D98CBCBB87}</Project>
+      <Name>OpenGLESImageBasedLighting</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\05_IntroducingPVRCamera\OpenGLESIntroducingPVRCamera.vcxproj">
+      <Project>{895A7C57-F4F3-31C6-8529-1B92EDF6C236}</Project>
+      <Name>OpenGLESIntroducingPVRCamera</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\02_IntroducingPVRShell\OpenGLESIntroducingPVRShell.vcxproj">
+      <Project>{FEF817C7-FC4F-33E1-94BD-A982BE2930F9}</Project>
+      <Name>OpenGLESIntroducingPVRShell</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\03_IntroducingPVRUtils\OpenGLESIntroducingPVRUtils.vcxproj">
+      <Project>{BBCE726F-034B-3C3C-8C6F-4CFA9D82C65C}</Project>
+      <Name>OpenGLESIntroducingPVRUtils</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\04_IntroducingUIRenderer\OpenGLESIntroducingUIRenderer.vcxproj">
+      <Project>{35B680F5-6FEF-3736-95B7-989E661832E3}</Project>
+      <Name>OpenGLESIntroducingUIRenderer</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\LUTColorCorrection\OpenGLESLUTColorCorrection.vcxproj">
+      <Project>{3A22911B-02AB-30D9-A2F8-6AEEB76F4392}</Project>
+      <Name>OpenGLESLUTColorCorrection</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\Multithreading\OpenGLESMultithreading.vcxproj">
+      <Project>{380B1AED-D078-33C4-8F24-0FDFBBEA05E5}</Project>
+      <Name>OpenGLESMultithreading</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\MultiviewVR\OpenGLESMultiviewVR.vcxproj">
+      <Project>{22214CA3-69A9-3681-B72D-AF3EA0FE7A94}</Project>
+      <Name>OpenGLESMultiviewVR</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\OpenCLExample\OpenGLESOpenCLExample.vcxproj">
+      <Project>{7076AAF3-62C1-3267-9490-F3C211CAFEDE}</Project>
+      <Name>OpenGLESOpenCLExample</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\PVRScopeExample\OpenGLESPVRScopeExample.vcxproj">
+      <Project>{0BB146A2-47BB-3F18-92AF-D3EED4B73B45}</Project>
+      <Name>OpenGLESPVRScopeExample</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\PVRScopeRemote\OpenGLESPVRScopeRemote.vcxproj">
+      <Project>{8D23B1BA-3C95-316D-892D-08EB4CD1146C}</Project>
+      <Name>OpenGLESPVRScopeRemote</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\ParticleSystem\OpenGLESParticleSystem.vcxproj">
+      <Project>{6CF5E54D-3A47-3B84-B18A-78028834D6AD}</Project>
+      <Name>OpenGLESParticleSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\PostProcessing\OpenGLESPostProcessing.vcxproj">
+      <Project>{93CE8AE7-1A90-3AD6-9EA8-4F68D011D4FB}</Project>
+      <Name>OpenGLESPostProcessing</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\Shadows\OpenGLESShadows.vcxproj">
+      <Project>{76DCE4B3-133D-3EE3-9821-0044F8988A06}</Project>
+      <Name>OpenGLESShadows</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\Skinning\OpenGLESSkinning.vcxproj">
+      <Project>{C6E12CC9-2B40-36A1-8FD9-F3D00747BC25}</Project>
+      <Name>OpenGLESSkinning</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

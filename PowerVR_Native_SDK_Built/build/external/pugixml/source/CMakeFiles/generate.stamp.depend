@@ -1,0 +1,4 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.3/Modules/GNUInstallDirs.cmake
+D:/OpenGLES_Code/Native_SDK/external/pugixml/source/CMakeLists.txt
+D:/OpenGLES_Code/Native_SDK/external/pugixml/source/scripts/pugixml.pc.in

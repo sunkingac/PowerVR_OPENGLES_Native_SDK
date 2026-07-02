@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\build\CMakeFiles\2c2d1d8cdaa648870c22ab0a9800ab39\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C4F92354-A0CD-3184-92CE-F371797C7444}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

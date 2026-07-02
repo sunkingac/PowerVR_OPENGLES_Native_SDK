@@ -1,0 +1,349 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{72A0EF76-FC48-308B-ADF2-B71820FAF83B}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\Vulkan\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/Vulkan/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/Vulkan/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/Vulkan/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/Vulkan/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\ZERO_CHECK.vcxproj">
+      <Project>{4E383245-1CD0-398E-96BB-EB5F648852F7}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\AmbientOcclusion\VulkanAmbientOcclusion.vcxproj">
+      <Project>{81670D6F-9063-3DD9-9741-01BB203B99CC}</Project>
+      <Name>VulkanAmbientOcclusion</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\AntiAliasing\VulkanAntiAliasing.vcxproj">
+      <Project>{9E3D611A-0EA7-3746-B9CB-559833DB6C2C}</Project>
+      <Name>VulkanAntiAliasing</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\Bumpmap\VulkanBumpmap.vcxproj">
+      <Project>{3011F5D1-CCA5-3821-92DD-782EA61C8AB4}</Project>
+      <Name>VulkanBumpmap</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\DeferredShading\VulkanDeferredShading.vcxproj">
+      <Project>{6B43AB3A-BD4C-314D-8E9E-888C6F96AFA6}</Project>
+      <Name>VulkanDeferredShading</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\DeferredShadingPFX\VulkanDeferredShadingPFX.vcxproj">
+      <Project>{B02C3BCF-1EAE-3241-958D-3F9E8EA01B77}</Project>
+      <Name>VulkanDeferredShadingPFX</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\ExampleUI\VulkanExampleUI.vcxproj">
+      <Project>{F7395418-2538-3339-A8B8-085FDD5F513C}</Project>
+      <Name>VulkanExampleUI</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\GPUControlledRendering\VulkanGPUControlledRendering.vcxproj">
+      <Project>{94A03420-76E9-3CF3-AB06-5B26DA0E3B65}</Project>
+      <Name>VulkanGPUControlledRendering</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\GameOfLife\VulkanGameOfLife.vcxproj">
+      <Project>{1F30787C-6D7C-374C-8B06-D1133416727C}</Project>
+      <Name>VulkanGameOfLife</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\GaussianBlur\VulkanGaussianBlur.vcxproj">
+      <Project>{355BD243-5771-3822-85AD-C91535DBF936}</Project>
+      <Name>VulkanGaussianBlur</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\Glass\VulkanGlass.vcxproj">
+      <Project>{59E23A01-860F-3D7C-87D7-80408FDB100D}</Project>
+      <Name>VulkanGlass</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\GnomeHorde\VulkanGnomeHorde.vcxproj">
+      <Project>{EDC09314-8817-3331-A9C6-29F000D30A68}</Project>
+      <Name>VulkanGnomeHorde</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\01_HelloAPI\VulkanHelloAPI.vcxproj">
+      <Project>{0148971F-DC80-30CF-A4DB-60F7A924437D}</Project>
+      <Name>VulkanHelloAPI</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\HelloRayTracing\VulkanHelloRayTracing.vcxproj">
+      <Project>{2DF08401-EB28-348E-8D7C-205D9D660CFA}</Project>
+      <Name>VulkanHelloRayTracing</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\HybridHardShadows\VulkanHybridHardShadows.vcxproj">
+      <Project>{C7C5AB0D-65C7-3D2C-A458-328727333C07}</Project>
+      <Name>VulkanHybridHardShadows</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\HybridReflections\VulkanHybridReflections.vcxproj">
+      <Project>{288667F6-EA06-39CD-AFA3-16836CE73E07}</Project>
+      <Name>VulkanHybridReflections</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\HybridRefractions\VulkanHybridRefractions.vcxproj">
+      <Project>{61934AC8-109D-3080-9481-710D843FC9CF}</Project>
+      <Name>VulkanHybridRefractions</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\HybridSoftShadows\VulkanHybridSoftShadows.vcxproj">
+      <Project>{E7948AD8-B1F0-3205-8ADF-33CD8F5A1F49}</Project>
+      <Name>VulkanHybridSoftShadows</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\HybridTransparency\VulkanHybridTransparency.vcxproj">
+      <Project>{AE2B7BCD-8C76-33B8-A425-9079BE40AC8A}</Project>
+      <Name>VulkanHybridTransparency</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\ImageBasedLightingMapGenerator\VulkanIBLMapsGenerator.vcxproj">
+      <Project>{812430E5-FEDA-36EF-A5A7-9600A5BCD31D}</Project>
+      <Name>VulkanIBLMapsGenerator</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\IMGTextureFilterCubic\VulkanIMGTextureFilterCubic.vcxproj">
+      <Project>{3DE131C9-F556-32EB-8135-6DBF3BDCE26D}</Project>
+      <Name>VulkanIMGTextureFilterCubic</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\ImageBasedLighting\VulkanImageBasedLighting.vcxproj">
+      <Project>{108D280C-7F72-3684-81CD-11C911E42A4D}</Project>
+      <Name>VulkanImageBasedLighting</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\02_IntroducingPVRShell\VulkanIntroducingPVRShell.vcxproj">
+      <Project>{17551F24-1FD7-33EB-AB55-886D6BCA6109}</Project>
+      <Name>VulkanIntroducingPVRShell</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\04_IntroducingPVRUtils\VulkanIntroducingPVRUtils.vcxproj">
+      <Project>{ED137355-8255-36D4-8ED5-34FDD555C554}</Project>
+      <Name>VulkanIntroducingPVRUtils</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\03_IntroducingPVRVk\VulkanIntroducingPVRVk.vcxproj">
+      <Project>{0CB40A83-CF42-3B11-9D92-9D1AB44D08C0}</Project>
+      <Name>VulkanIntroducingPVRVk</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\05_IntroducingUIRenderer\VulkanIntroducingUIRenderer.vcxproj">
+      <Project>{0867A867-D7FF-3EDF-B03B-D0D132E3561E}</Project>
+      <Name>VulkanIntroducingUIRenderer</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\MatrixMultiplication\VulkanMatrixMultiplication.vcxproj">
+      <Project>{4CB5096D-F702-34C2-810B-63CBEC40E2B8}</Project>
+      <Name>VulkanMatrixMultiplication</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\MultiSampling\VulkanMultiSampling.vcxproj">
+      <Project>{E96C8302-1059-36D0-8B6B-462AEB783B0F}</Project>
+      <Name>VulkanMultiSampling</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\Multithreading\VulkanMultithreading.vcxproj">
+      <Project>{8E3424A9-6C8D-3949-94D1-399816BEB36B}</Project>
+      <Name>VulkanMultithreading</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PVRScopeExample\VulkanPVRScopeExample.vcxproj">
+      <Project>{2C92055F-AEF4-3907-B50C-847F3194811E}</Project>
+      <Name>VulkanPVRScopeExample</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PVRScopeRemote\VulkanPVRScopeRemote.vcxproj">
+      <Project>{5E88C9B5-79E9-3BAD-B6B2-8FCBA599243E}</Project>
+      <Name>VulkanPVRScopeRemote</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\ParticleSystem\VulkanParticleSystem.vcxproj">
+      <Project>{A2D85489-EA9F-3381-93FC-FFB92055A8B7}</Project>
+      <Name>VulkanParticleSystem</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PipelineCache\VulkanPipelineCache.vcxproj">
+      <Project>{4C6A6384-E76A-3265-BDD5-CA88DA46D02D}</Project>
+      <Name>VulkanPipelineCache</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\PostProcessing\VulkanPostProcessing.vcxproj">
+      <Project>{0D65CA70-D700-378D-A65F-CA68205B1C92}</Project>
+      <Name>VulkanPostProcessing</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\RayTracedHardShadows\VulkanRayTracedHardShadows.vcxproj">
+      <Project>{A74EC0E6-D838-37DA-AF98-BA49E3DFE2D6}</Project>
+      <Name>VulkanRayTracedHardShadows</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\RayTracingDenoising\VulkanRayTracingDenoising.vcxproj">
+      <Project>{B9F68094-699F-3E97-931E-31519C9E96E1}</Project>
+      <Name>VulkanRayTracingDenoising</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\SPHFluidSimulation\VulkanSPHFluidSimulation.vcxproj">
+      <Project>{096899C9-708C-3ACA-A745-05506D7A1342}</Project>
+      <Name>VulkanSPHFluidSimulation</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\Shadows\VulkanShadows.vcxproj">
+      <Project>{9963F29F-B88A-366F-9AC7-C7D601869683}</Project>
+      <Name>VulkanShadows</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\Skinning\VulkanSkinning.vcxproj">
+      <Project>{86DFF791-B987-37C3-B589-884DE5F8052E}</Project>
+      <Name>VulkanSkinning</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\Subgroups\VulkanSubgroups.vcxproj">
+      <Project>{BAC78412-517E-33D6-9AA8-B12CC5C45E7D}</Project>
+      <Name>VulkanSubgroups</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\Supernova\VulkanSupernova.vcxproj">
+      <Project>{1643A3E5-0FFC-3A5B-8446-C169B197AF84}</Project>
+      <Name>VulkanSupernova</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\TimelineSemaphores\VulkanTimelineSemaphores.vcxproj">
+      <Project>{0715250A-B0AA-323C-8B7A-77C02EE62BFB}</Project>
+      <Name>VulkanTimelineSemaphores</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\examples\Vulkan\YCbCrTextureSampling\VulkanYCbCrTextureSampling.vcxproj">
+      <Project>{847D7B48-0449-3D78-85CD-11AA9A165D41}</Project>
+      <Name>VulkanYCbCrTextureSampling</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

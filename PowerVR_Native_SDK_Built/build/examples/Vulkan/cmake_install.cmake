@@ -1,0 +1,87 @@
+# Install script for directory: D:/OpenGLES_Code/Native_SDK/examples/Vulkan
+
+# Set the install prefix
+if(NOT DEFINED CMAKE_INSTALL_PREFIX)
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/PowerVR_SDK")
+endif()
+string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
+
+# Set the install configuration name.
+if(NOT DEFINED CMAKE_INSTALL_CONFIG_NAME)
+  if(BUILD_TYPE)
+    string(REGEX REPLACE "^[^A-Za-z0-9_]+" ""
+           CMAKE_INSTALL_CONFIG_NAME "${BUILD_TYPE}")
+  else()
+    set(CMAKE_INSTALL_CONFIG_NAME "Release")
+  endif()
+  message(STATUS "Install configuration: \"${CMAKE_INSTALL_CONFIG_NAME}\"")
+endif()
+
+# Set the component getting installed.
+if(NOT CMAKE_INSTALL_COMPONENT)
+  if(COMPONENT)
+    message(STATUS "Install component: \"${COMPONENT}\"")
+    set(CMAKE_INSTALL_COMPONENT "${COMPONENT}")
+  else()
+    set(CMAKE_INSTALL_COMPONENT)
+  endif()
+endif()
+
+# Is this installation the result of a crosscompile?
+if(NOT DEFINED CMAKE_CROSSCOMPILING)
+  set(CMAKE_CROSSCOMPILING "FALSE")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for each subdirectory.
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/01_HelloAPI/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/02_IntroducingPVRShell/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/03_IntroducingPVRVk/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/04_IntroducingPVRUtils/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/05_IntroducingUIRenderer/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/AntiAliasing/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/AmbientOcclusion/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/Bumpmap/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/DeferredShading/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/DeferredShadingPFX/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/ExampleUI/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/GameOfLife/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/GaussianBlur/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/Glass/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/GnomeHorde/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/GPUControlledRendering/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/HelloRayTracing/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/HybridHardShadows/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/HybridReflections/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/HybridRefractions/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/HybridSoftShadows/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/HybridTransparency/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/ImageBasedLighting/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/ImageBasedLightingMapGenerator/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/IMGTextureFilterCubic/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/MatrixMultiplication/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/MultiSampling/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/Multithreading/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/ParticleSystem/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/PipelineCache/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/PostProcessing/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/PVRScopeExample/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/PVRScopeRemote/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/RayTracedHardShadows/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/RayTracingDenoising/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/Shadows/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/Skinning/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/SPHFluidSimulation/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/Subgroups/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/Supernova/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/YCbCrTextureSampling/cmake_install.cmake")
+  include("D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/TimelineSemaphores/cmake_install.cmake")
+
+endif()
+
+string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
+       "${CMAKE_INSTALL_MANIFEST_FILES}")
+if(CMAKE_INSTALL_LOCAL_ONLY)
+  file(WRITE "D:/OpenGLES_Code/Native_SDK/build/examples/Vulkan/install_local_manifest.txt"
+     "${CMAKE_INSTALL_MANIFEST_CONTENT}")
+endif()

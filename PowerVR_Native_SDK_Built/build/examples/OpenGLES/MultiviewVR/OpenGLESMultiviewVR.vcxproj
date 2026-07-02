@@ -1,0 +1,445 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{22214CA3-69A9-3681-B72D-AF3EA0FE7A94}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>OpenGLESMultiviewVR</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\OpenGLES_Code\Native_SDK\build\bin\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">OpenGLESMultiviewVR.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">OpenGLESMultiviewVR</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\OpenGLES_Code\Native_SDK\build\bin\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">OpenGLESMultiviewVR.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">OpenGLESMultiviewVR</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\OpenGLES_Code\Native_SDK\build\bin\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">OpenGLESMultiviewVR.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">OpenGLESMultiviewVR</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\OpenGLES_Code\Native_SDK\build\bin\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">OpenGLESMultiviewVR.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">OpenGLESMultiviewVR</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4127;4201;4245;4365;4389;4018;4706</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode>true</SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;DEBUG=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;DEBUG=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\..\..\framework\PVRShell\Debug\PVRShell.lib;..\..\..\framework\PVRUtils\OpenGLES\Debug\PVRUtilsGles.lib;..\..\..\framework\PVRAssets\Debug\PVRAssets.lib;..\..\..\framework\PVRCore\Debug\PVRCore.lib;-incremental;..\..\..\external\pugixml\source\Debug\pugixml.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/Debug/OpenGLESMultiviewVR.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/OpenGLES_Code/Native_SDK/build/bin/Debug/OpenGLESMultiviewVR.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4127;4201;4245;4365;4389;4018;4706</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NDEBUG=1;RELEASE=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NDEBUG=1;RELEASE=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\..\..\framework\PVRShell\Release\PVRShell.lib;..\..\..\framework\PVRUtils\OpenGLES\Release\PVRUtilsGles.lib;..\..\..\framework\PVRAssets\Release\PVRAssets.lib;..\..\..\framework\PVRCore\Release\PVRCore.lib;..\..\..\external\pugixml\source\Release\pugixml.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /LTCG:INCREMENTAL</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/Release/OpenGLESMultiviewVR.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/OpenGLES_Code/Native_SDK/build/bin/Release/OpenGLESMultiviewVR.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4127;4201;4245;4365;4389;4018;4706</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NDEBUG=1;RELEASE=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NDEBUG=1;RELEASE=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\..\..\framework\PVRShell\MinSizeRel\PVRShell.lib;..\..\..\framework\PVRUtils\OpenGLES\MinSizeRel\PVRUtilsGles.lib;..\..\..\framework\PVRAssets\MinSizeRel\PVRAssets.lib;..\..\..\framework\PVRCore\MinSizeRel\PVRCore.lib;..\..\..\external\pugixml\source\MinSizeRel\pugixml.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /LTCG:INCREMENTAL</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/MinSizeRel/OpenGLESMultiviewVR.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/OpenGLES_Code/Native_SDK/build/bin/MinSizeRel/OpenGLESMultiviewVR.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4127;4201;4245;4365;4389;4018;4706</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NDEBUG=1;RELEASE=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NDEBUG=1;RELEASE=1;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRSHELL_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;PVRCORE_PRESENT=1;PVRUTILSGLES_PRESENT=1;PVRASSETS_PRESENT=1;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;C:\bld\internal\DTSDK2\DT-SDK\external\glm\source;C:\bld\internal\DTSDK2\DT-SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\..\..\framework\PVRShell\RelWithDebInfo\PVRShell.lib;..\..\..\framework\PVRUtils\OpenGLES\RelWithDebInfo\PVRUtilsGles.lib;..\..\..\framework\PVRAssets\RelWithDebInfo\PVRAssets.lib;..\..\..\framework\PVRCore\RelWithDebInfo\PVRCore.lib;..\..\..\external\pugixml\source\RelWithDebInfo\pugixml.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /LTCG:INCREMENTAL</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/RelWithDebInfo/OpenGLESMultiviewVR.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/OpenGLES_Code/Native_SDK/build/bin/RelWithDebInfo/OpenGLESMultiviewVR.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\examples\OpenGLES\MultiviewVR\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/MultiviewVR/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\OpenGLES_Code\Native_SDK\res\Windows\Resources.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\MultiviewVR\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/MultiviewVR/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\OpenGLES_Code\Native_SDK\res\Windows\Resources.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\MultiviewVR\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/MultiviewVR/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\OpenGLES_Code\Native_SDK\res\Windows\Resources.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\MultiviewVR\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/examples/OpenGLES/MultiviewVR/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/examples/OpenGLES/MultiviewVR/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\OpenGLES_Code\Native_SDK\res\Windows\Resources.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\MultiviewVR\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\examples\OpenGLES\MultiviewVR\OpenGLESMultiviewVR.cpp" />
+    <ResourceCompile Include="D:\OpenGLES_Code\Native_SDK\res\Windows\shared.rc" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\res\Windows\resource.h" />
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\GnomeToy\GnomeToy.pod">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\GnomeToy\GnomeWood.pvr">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\GnomeToy\GnomeWood_astc.pvr">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\GnomeToy\DarkWood.pvr">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\GnomeToy\DarkWood_astc.pvr">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\GnomeToy\ClearWood.pvr">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\assets\GnomeToy\ClearWood_astc.pvr">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\OpenGLES\MultiviewVR\FragShader_ES3.fsh">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\OpenGLES\MultiviewVR\VertShader_ES3.vsh">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\OpenGLES\MultiviewVR\TexQuadFragShader_ES3.fsh">
+    </None>
+    <None Include="D:\OpenGLES_Code\Native_SDK\examples\OpenGLES\MultiviewVR\TexQuadVertShader_ES3.vsh">
+    </None>
+    <ResourceCompile Include="D:\OpenGLES_Code\Native_SDK\build\examples\OpenGLES\MultiviewVR\cmake-resources\Resources.rc" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\ZERO_CHECK.vcxproj">
+      <Project>{4E383245-1CD0-398E-96BB-EB5F648852F7}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\PVRAssets.vcxproj">
+      <Project>{43DE0D89-CB7F-36CC-B4AA-05456197F098}</Project>
+      <Name>PVRAssets</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\framework\PVRCore\PVRCore.vcxproj">
+      <Project>{4D3040D4-F1CF-3D68-8F79-1893ABFFD57F}</Project>
+      <Name>PVRCore</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\framework\PVRShell\PVRShell.vcxproj">
+      <Project>{59AC7BBA-AF59-3F6F-A9AD-ECD271351181}</Project>
+      <Name>PVRShell</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\framework\PVRUtils\OpenGLES\PVRUtilsGles.vcxproj">
+      <Project>{DFB98BB8-0203-3244-8500-2CAC7F1774A4}</Project>
+      <Name>PVRUtilsGles</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\external\pugixml\source\pugixml.vcxproj">
+      <Project>{8697706E-C0A6-311C-BF92-60C926DA3753}</Project>
+      <Name>pugixml</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

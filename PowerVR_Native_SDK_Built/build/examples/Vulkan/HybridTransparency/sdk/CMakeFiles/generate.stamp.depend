@@ -1,0 +1,11 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.3/Modules/CheckCXXCompilerFlag.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/GNUInstallDirs.cmake
+D:/OpenGLES_Code/Native_SDK/CMakeLists.txt
+D:/OpenGLES_Code/Native_SDK/Configuration.cmake
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/assets.cmake
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/compile_options.cmake
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/executable.cmake
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/spirv.cmake
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/submodules.cmake
+D:/OpenGLES_Code/Native_SDK/framework/FrameworkCommon.cmake

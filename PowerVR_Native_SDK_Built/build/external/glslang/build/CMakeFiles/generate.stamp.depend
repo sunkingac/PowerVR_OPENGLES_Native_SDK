@@ -1,0 +1,10 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDependentOption.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/CTest.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/CTestUseLaunchers.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/GNUInstallDirs.cmake
+D:/OpenGLES_Code/Native_SDK/external/glslang/source/CHANGES.md
+D:/OpenGLES_Code/Native_SDK/external/glslang/source/CMakeLists.txt
+D:/OpenGLES_Code/Native_SDK/external/glslang/source/ChooseMSVCCRT.cmake
+D:/OpenGLES_Code/Native_SDK/external/glslang/source/build_info.h.tmpl
+D:/OpenGLES_Code/Native_SDK/external/glslang/source/parse_version.cmake

@@ -1,0 +1,806 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="../../framework/PVRAssets/PVRAssets.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="43de0d89-cb7f-36cc-b4aa-05456197f098">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRCore/PVRCore.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4d3040d4-f1cf-3d68-8f79-1893abffd57f">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRPfx/PVRPfx.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f0ee16b2-7d0d-3c6c-be21-def8379ded77">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRShell/PVRShell.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="59ac7bba-af59-3f6f-a9ad-ecd271351181">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRSuperResolution/PVRSuperResolution.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="78f26dcb-2816-3a4d-8bf6-886f6784ddcc">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="2b376e09-afd8-3c1c-830c-020463136abb">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../framework/PVRVk/PVRVk.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="bda3ae0a-53de-313e-a848-13bd0e95d75c">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="AmbientOcclusion/VulkanAmbientOcclusion.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="81670d6f-9063-3dd9-9741-01bb203b99cc">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="AntiAliasing/VulkanAntiAliasing.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="9e3d611a-0ea7-3746-b9cb-559833db6c2c">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Bumpmap/VulkanBumpmap.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3011f5d1-cca5-3821-92dd-782ea61c8ab4">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="DeferredShading/VulkanDeferredShading.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6b43ab3a-bd4c-314d-8e9e-888c6f96afa6">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="DeferredShadingPFX/VulkanDeferredShadingPFX.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="b02c3bcf-1eae-3241-958d-3f9e8ea01b77">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRPfx/PVRPfx.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="ExampleUI/VulkanExampleUI.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f7395418-2538-3339-a8b8-085fdd5f513c">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="GPUControlledRendering/VulkanGPUControlledRendering.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="94a03420-76e9-3cf3-ab06-5b26da0e3b65">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="GameOfLife/VulkanGameOfLife.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="1f30787c-6d7c-374c-8b06-d1133416727c">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="GaussianBlur/VulkanGaussianBlur.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="355bd243-5771-3822-85ad-c91535dbf936">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Glass/VulkanGlass.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="59e23a01-860f-3d7c-87d7-80408fdb100d">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="GnomeHorde/VulkanGnomeHorde.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="edc09314-8817-3331-a9c6-29f000d30a68">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="01_HelloAPI/VulkanHelloAPI.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0148971f-dc80-30cf-a4db-60f7a924437d">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="HelloRayTracing/VulkanHelloRayTracing.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="2df08401-eb28-348e-8d7c-205d9d660cfa">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="HybridHardShadows/VulkanHybridHardShadows.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="c7c5ab0d-65c7-3d2c-a458-328727333c07">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="HybridReflections/VulkanHybridReflections.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="288667f6-ea06-39cd-afa3-16836ce73e07">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="HybridRefractions/VulkanHybridRefractions.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="61934ac8-109d-3080-9481-710d843fc9cf">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="HybridSoftShadows/VulkanHybridSoftShadows.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e7948ad8-b1f0-3205-8adf-33cd8f5a1f49">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="HybridTransparency/VulkanHybridTransparency.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="ae2b7bcd-8c76-33b8-a425-9079be40ac8a">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="ImageBasedLightingMapGenerator/VulkanIBLMapsGenerator.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="812430e5-feda-36ef-a5a7-9600a5bcd31d">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="IMGTextureFilterCubic/VulkanIMGTextureFilterCubic.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3de131c9-f556-32eb-8135-6dbf3bdce26d">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="ImageBasedLighting/VulkanImageBasedLighting.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="108d280c-7f72-3684-81cd-11c911e42a4d">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="02_IntroducingPVRShell/VulkanIntroducingPVRShell.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="17551f24-1fd7-33eb-ab55-886d6bca6109">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="04_IntroducingPVRUtils/VulkanIntroducingPVRUtils.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="ed137355-8255-36d4-8ed5-34fdd555c554">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="03_IntroducingPVRVk/VulkanIntroducingPVRVk.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0cb40a83-cf42-3b11-9d92-9d1ab44d08c0">
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="05_IntroducingUIRenderer/VulkanIntroducingUIRenderer.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0867a867-d7ff-3edf-b03b-d0d132e3561e">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="MatrixMultiplication/VulkanMatrixMultiplication.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4cb5096d-f702-34c2-810b-63cbec40e2b8">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="MultiSampling/VulkanMultiSampling.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e96c8302-1059-36d0-8b6b-462aeb783b0f">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Multithreading/VulkanMultithreading.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8e3424a9-6c8d-3949-94d1-399816beb36b">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="PVRScopeExample/VulkanPVRScopeExample.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="2c92055f-aef4-3907-b50c-847f3194811e">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="PVRScopeRemote/VulkanPVRScopeRemote.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="5e88c9b5-79e9-3bad-b6b2-8fcba599243e">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="ParticleSystem/VulkanParticleSystem.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="a2d85489-ea9f-3381-93fc-ffb92055a8b7">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="PipelineCache/VulkanPipelineCache.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4c6a6384-e76a-3265-bdd5-ca88da46d02d">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="PostProcessing/VulkanPostProcessing.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0d65ca70-d700-378d-a65f-ca68205b1c92">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="RayTracedHardShadows/VulkanRayTracedHardShadows.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="a74ec0e6-d838-37da-af98-ba49e3dfe2d6">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="RayTracingDenoising/VulkanRayTracingDenoising.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="b9f68094-699f-3e97-931e-31519c9e96e1">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="SPHFluidSimulation/VulkanSPHFluidSimulation.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="096899c9-708c-3aca-a745-05506d7a1342">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Shadows/VulkanShadows.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="9963f29f-b88a-366f-9ac7-c7d601869683">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Skinning/VulkanSkinning.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="86dff791-b987-37c3-b589-884de5f8052e">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRPfx/PVRPfx.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Subgroups/VulkanSubgroups.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="bac78412-517e-33d6-9aa8-b12cc5c45e7d">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="Supernova/VulkanSupernova.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="1643a3e5-0ffc-3a5b-8446-c169b197af84">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRSuperResolution/PVRSuperResolution.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="TimelineSemaphores/VulkanTimelineSemaphores.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0715250a-b0aa-323c-8b7a-77c02ee62bfb">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="YCbCrTextureSampling/VulkanYCbCrTextureSampling.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="847d7b48-0449-3d78-85cd-11aa9a165d41">
+		<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRUtils/Vulkan/PVRUtilsVk.vcxproj"/>
+		<BuildDependency Project="../../framework/PVRVk/PVRVk.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+		<BuildDependency Project="../../external/glslang/build/StandAlone/glslangValidator.vcxproj"/>
+		<BuildDependency Project="../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../external/pugixml/source/pugixml.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8697706e-c0a6-311c-bf92-60c926da3753">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Folder Name="/CMakePredefinedTargets/">
+		<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="72a0ef76-fc48-308b-adf2-b71820faf83b" DefaultStartup="true">
+			<BuildDependency Project="AmbientOcclusion/VulkanAmbientOcclusion.vcxproj"/>
+			<BuildDependency Project="AntiAliasing/VulkanAntiAliasing.vcxproj"/>
+			<BuildDependency Project="Bumpmap/VulkanBumpmap.vcxproj"/>
+			<BuildDependency Project="DeferredShading/VulkanDeferredShading.vcxproj"/>
+			<BuildDependency Project="DeferredShadingPFX/VulkanDeferredShadingPFX.vcxproj"/>
+			<BuildDependency Project="ExampleUI/VulkanExampleUI.vcxproj"/>
+			<BuildDependency Project="GPUControlledRendering/VulkanGPUControlledRendering.vcxproj"/>
+			<BuildDependency Project="GameOfLife/VulkanGameOfLife.vcxproj"/>
+			<BuildDependency Project="GaussianBlur/VulkanGaussianBlur.vcxproj"/>
+			<BuildDependency Project="Glass/VulkanGlass.vcxproj"/>
+			<BuildDependency Project="GnomeHorde/VulkanGnomeHorde.vcxproj"/>
+			<BuildDependency Project="01_HelloAPI/VulkanHelloAPI.vcxproj"/>
+			<BuildDependency Project="HelloRayTracing/VulkanHelloRayTracing.vcxproj"/>
+			<BuildDependency Project="HybridHardShadows/VulkanHybridHardShadows.vcxproj"/>
+			<BuildDependency Project="HybridReflections/VulkanHybridReflections.vcxproj"/>
+			<BuildDependency Project="HybridRefractions/VulkanHybridRefractions.vcxproj"/>
+			<BuildDependency Project="HybridSoftShadows/VulkanHybridSoftShadows.vcxproj"/>
+			<BuildDependency Project="HybridTransparency/VulkanHybridTransparency.vcxproj"/>
+			<BuildDependency Project="ImageBasedLightingMapGenerator/VulkanIBLMapsGenerator.vcxproj"/>
+			<BuildDependency Project="IMGTextureFilterCubic/VulkanIMGTextureFilterCubic.vcxproj"/>
+			<BuildDependency Project="ImageBasedLighting/VulkanImageBasedLighting.vcxproj"/>
+			<BuildDependency Project="02_IntroducingPVRShell/VulkanIntroducingPVRShell.vcxproj"/>
+			<BuildDependency Project="04_IntroducingPVRUtils/VulkanIntroducingPVRUtils.vcxproj"/>
+			<BuildDependency Project="03_IntroducingPVRVk/VulkanIntroducingPVRVk.vcxproj"/>
+			<BuildDependency Project="05_IntroducingUIRenderer/VulkanIntroducingUIRenderer.vcxproj"/>
+			<BuildDependency Project="MatrixMultiplication/VulkanMatrixMultiplication.vcxproj"/>
+			<BuildDependency Project="MultiSampling/VulkanMultiSampling.vcxproj"/>
+			<BuildDependency Project="Multithreading/VulkanMultithreading.vcxproj"/>
+			<BuildDependency Project="PVRScopeExample/VulkanPVRScopeExample.vcxproj"/>
+			<BuildDependency Project="PVRScopeRemote/VulkanPVRScopeRemote.vcxproj"/>
+			<BuildDependency Project="ParticleSystem/VulkanParticleSystem.vcxproj"/>
+			<BuildDependency Project="PipelineCache/VulkanPipelineCache.vcxproj"/>
+			<BuildDependency Project="PostProcessing/VulkanPostProcessing.vcxproj"/>
+			<BuildDependency Project="RayTracedHardShadows/VulkanRayTracedHardShadows.vcxproj"/>
+			<BuildDependency Project="RayTracingDenoising/VulkanRayTracingDenoising.vcxproj"/>
+			<BuildDependency Project="SPHFluidSimulation/VulkanSPHFluidSimulation.vcxproj"/>
+			<BuildDependency Project="Shadows/VulkanShadows.vcxproj"/>
+			<BuildDependency Project="Skinning/VulkanSkinning.vcxproj"/>
+			<BuildDependency Project="Subgroups/VulkanSubgroups.vcxproj"/>
+			<BuildDependency Project="Supernova/VulkanSupernova.vcxproj"/>
+			<BuildDependency Project="TimelineSemaphores/VulkanTimelineSemaphores.vcxproj"/>
+			<BuildDependency Project="YCbCrTextureSampling/VulkanYCbCrTextureSampling.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="64e54f53-63a8-32f0-a969-4d6bb6c9f2d3">
+			<BuildDependency Project="ALL_BUILD.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="../../ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4e383245-1cd0-398e-96bb-eb5f648852f7"/>
+	</Folder>
+	<Folder Name="/glslang/">
+		<Project Path="../../external/glslang/build/glslang/GenericCodeGen.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="560ba790-90bd-3abb-be09-9a3ff0e4d5b6">
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="../../external/glslang/build/glslang/MachineIndependent.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d000e621-b099-3747-8a35-ba7cc349a137">
+			<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f31f1684-b70e-3e63-9bf0-87279abe56e5">
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7c33e76e-151d-34bc-811c-70d0944922ba">
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="../../external/glslang/build/SPIRV/SPIRV.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6c183810-b120-30e1-b09b-31b7cc0e713f">
+			<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="../../external/glslang/build/SPIRV/SPVRemapper.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="5ddecedf-6fc1-3c87-af38-37cd2aff0281">
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="../../external/glslang/build/glslang/glslang.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="1c4c6b93-5d61-3476-9ff0-f1ed929b4570">
+			<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="../../external/glslang/build/StandAlone/glslang-default-resource-limits.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="04c107ac-e422-3033-997c-10678dd3e012">
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		</Project>
+	</Folder>
+	<Folder Name="/tools/">
+		<Project Path="../../external/glslang/build/StandAlone/glslangValidator.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="23052c55-b28a-3c34-9477-0adae7eac931">
+			<BuildDependency Project="../../external/glslang/build/glslang/GenericCodeGen.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/MachineIndependent.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/OGLCompilersDLL/OGLCompiler.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/OSDependent/Windows/OSDependent.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/SPIRV/SPIRV.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/SPIRV/SPVRemapper.vcxproj"/>
+			<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/glslang/glslang.vcxproj"/>
+			<BuildDependency Project="../../external/glslang/build/StandAlone/glslang-default-resource-limits.vcxproj"/>
+		</Project>
+	</Folder>
+</Solution>

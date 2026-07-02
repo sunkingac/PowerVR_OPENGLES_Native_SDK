@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="OpenGLESIMGTextureFilterCubic.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="ab9f5ade-8670-36e4-822f-1469f0e9735a" DefaultStartup="true">
+		<BuildDependency Project="../../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../../framework/PVRShell/PVRShell.vcxproj"/>
+		<BuildDependency Project="../../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj"/>
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../../framework/PVRAssets/PVRAssets.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="43de0d89-cb7f-36cc-b4aa-05456197f098">
+		<BuildDependency Project="../../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../../framework/PVRCore/PVRCore.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4d3040d4-f1cf-3d68-8f79-1893abffd57f">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../../framework/PVRShell/PVRShell.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="59ac7bba-af59-3f6f-a9ad-ecd271351181">
+		<BuildDependency Project="../../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../../framework/PVRUtils/OpenGLES/PVRUtilsGles.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="dfb98bb8-0203-3244-8500-2cac7f1774a4">
+		<BuildDependency Project="../../../framework/PVRAssets/PVRAssets.vcxproj"/>
+		<BuildDependency Project="../../../framework/PVRCore/PVRCore.vcxproj"/>
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../external/pugixml/source/pugixml.vcxproj"/>
+	</Project>
+	<Project Path="../../../external/pugixml/source/pugixml.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8697706e-c0a6-311c-bf92-60c926da3753">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Folder Name="/CMakePredefinedTargets/">
+		<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="72a0ef76-fc48-308b-adf2-b71820faf83b">
+			<BuildDependency Project="OpenGLESIMGTextureFilterCubic.vcxproj"/>
+			<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		</Project>
+		<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="64e54f53-63a8-32f0-a969-4d6bb6c9f2d3">
+			<BuildDependency Project="ALL_BUILD.vcxproj"/>
+			<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="../../../ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4e383245-1cd0-398e-96bb-eb5f648852f7"/>
+	</Folder>
+</Solution>

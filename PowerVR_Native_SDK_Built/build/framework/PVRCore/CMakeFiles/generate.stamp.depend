@@ -1,0 +1,8 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake
+C:/Program Files/CMake/share/cmake-4.3/Modules/GNUInstallDirs.cmake
+D:/OpenGLES_Code/Native_SDK/build/framework/PVRCore/CMakeFiles/PVRCore/PVRCoreConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/compile_options.cmake
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/submodules.cmake
+D:/OpenGLES_Code/Native_SDK/framework/FrameworkCommon.cmake
+D:/OpenGLES_Code/Native_SDK/framework/PVRCore/CMakeLists.txt

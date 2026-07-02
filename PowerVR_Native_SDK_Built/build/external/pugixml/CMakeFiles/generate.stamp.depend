@@ -1,0 +1,5 @@
+# CMake generation dependency list for this directory.
+D:/OpenGLES_Code/Native_SDK/build/external/pugixml/CMakeFiles/build/pugixmlConfig.cmake.in
+D:/OpenGLES_Code/Native_SDK/cmake/utilities/project_utils.cmake
+D:/OpenGLES_Code/Native_SDK/external/Common.cmake
+D:/OpenGLES_Code/Native_SDK/external/pugixml/CMakeLists.txt

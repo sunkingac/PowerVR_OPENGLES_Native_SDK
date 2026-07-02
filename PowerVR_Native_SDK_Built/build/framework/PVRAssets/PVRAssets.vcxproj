@@ -1,0 +1,365 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{43DE0D89-CB7F-36CC-B4AA-05456197F098}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>PVRAssets</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">PVRAssets.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">PVRAssets</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">PVRAssets.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">PVRAssets</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">PVRAssets.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">PVRAssets</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">PVRAssets.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">PVRAssets</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode>true</SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;DEBUG=1;PVRCORE_PRESENT=1;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;DEBUG=1;PVRCORE_PRESENT=1;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;NDEBUG=1;RELEASE=1;PVRCORE_PRESENT=1;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;NDEBUG=1;RELEASE=1;PVRCORE_PRESENT=1;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;NDEBUG=1;RELEASE=1;PVRCORE_PRESENT=1;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;NDEBUG=1;RELEASE=1;PVRCORE_PRESENT=1;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;NDEBUG=1;RELEASE=1;PVRCORE_PRESENT=1;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_STL_EXTRA_DISABLED_WARNINGS=4774 ;_CRT_SECURE_NO_WARNINGS;PVRASSETS_PRESENT=1;WIN32_LEAN_AND_MEAN=1;VC_EXTRALEAN=1;NOMINMAX=1;NDEBUG=1;RELEASE=1;PVRCORE_PRESENT=1;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\OpenGLES_Code\Native_SDK\external\glm\source;D:\OpenGLES_Code\Native_SDK\external\pugixml\source\src;D:\OpenGLES_Code\Native_SDK\external\tinygltf\source;D:\OpenGLES_Code\Native_SDK\framework;D:\OpenGLES_Code\Native_SDK\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/framework/PVRAssets/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/framework/PVRAssets/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\PVRAssets\PVRAssetsConfig.cmake.in;D:\OpenGLES_Code\Native_SDK\cmake\utilities\compile_options.cmake;D:\OpenGLES_Code\Native_SDK\cmake\utilities\submodules.cmake;D:\OpenGLES_Code\Native_SDK\framework\FrameworkCommon.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/framework/PVRAssets/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/framework/PVRAssets/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\PVRAssets\PVRAssetsConfig.cmake.in;D:\OpenGLES_Code\Native_SDK\cmake\utilities\compile_options.cmake;D:\OpenGLES_Code\Native_SDK\cmake\utilities\submodules.cmake;D:\OpenGLES_Code\Native_SDK\framework\FrameworkCommon.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/framework/PVRAssets/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/framework/PVRAssets/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\PVRAssets\PVRAssetsConfig.cmake.in;D:\OpenGLES_Code\Native_SDK\cmake\utilities\compile_options.cmake;D:\OpenGLES_Code\Native_SDK\cmake\utilities\submodules.cmake;D:\OpenGLES_Code\Native_SDK\framework\FrameworkCommon.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/OpenGLES_Code/Native_SDK/framework/PVRAssets/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/OpenGLES_Code/Native_SDK -BD:/OpenGLES_Code/Native_SDK/build --check-stamp-file D:/OpenGLES_Code/Native_SDK/build/framework/PVRAssets/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\PVRAssets\PVRAssetsConfig.cmake.in;D:\OpenGLES_Code\Native_SDK\cmake\utilities\compile_options.cmake;D:\OpenGLES_Code\Native_SDK\cmake\utilities\submodules.cmake;D:\OpenGLES_Code\Native_SDK\framework\FrameworkCommon.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\OpenGLES_Code\Native_SDK\build\framework\PVRAssets\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\fileio\GltfReader.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\fileio\PODReader.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\Helper.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Animation.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Camera.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Light.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Mesh.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Model.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\ShadowVolume.cpp" />
+    <ClCompile Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\Volume.cpp" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\BoundingBox.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\Geometry.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\Helper.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\IndexedArray.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\Model.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\PVRAssets.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\ShadowVolume.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\Volume.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\fileio\GltfReader.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\fileio\PODDefines.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\fileio\PODReader.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Animation.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Camera.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Light.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\Mesh.h" />
+    <ClInclude Include="D:\OpenGLES_Code\Native_SDK\framework\PVRAssets\model\FormattedUserData.h" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\ZERO_CHECK.vcxproj">
+      <Project>{4E383245-1CD0-398E-96BB-EB5F648852F7}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\framework\PVRCore\PVRCore.vcxproj">
+      <Project>{4D3040D4-F1CF-3D68-8F79-1893ABFFD57F}</Project>
+      <Name>PVRCore</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\OpenGLES_Code\Native_SDK\build\external\pugixml\source\pugixml.vcxproj">
+      <Project>{8697706E-C0A6-311C-BF92-60C926DA3753}</Project>
+      <Name>pugixml</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,112 @@
+// Microsoft Visual C++ generated resource script.
+//
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        118
+#define _APS_NEXT_COMMAND_VALUE         40001
+#define _APS_NEXT_CONTROL_VALUE         1001
+#define _APS_NEXT_SYMED_VALUE           101
+#endif
+#endif
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef WIN32_LEAN_AND_MEAN
+#define WIN32_LEAN_AND_MEAN
+#endif
+#include "windows.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.K.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENG)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_UK
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+	"\r\n"
+	"\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""winres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RCDATA
+//
+/////////////////////////////////////////////////////////////////////////////
+GaussianBlurFragmentShader.fsh.template RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\Vulkan\\PostProcessing\\GaussianBlurFragmentShader.fsh.template"
+LinearGaussianBlurVertexShader.vsh.template RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\Vulkan\\PostProcessing\\LinearGaussianBlurVertexShader.vsh.template"
+LinearGaussianBlurFragmentShader.fsh.template RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\Vulkan\\PostProcessing\\LinearGaussianBlurFragmentShader.fsh.template"
+ComputeGaussianBlurHorizontalShader.csh.template RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\Vulkan\\PostProcessing\\ComputeGaussianBlurHorizontalShader.csh.template"
+ComputeGaussianBlurVerticalShader.csh.template RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\Vulkan\\PostProcessing\\ComputeGaussianBlurVerticalShader.csh.template"
+Satyr.pod RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\Satyr.pod"
+MarbleNormalMap.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\MarbleNormalMap.pvr"
+MarbleNormalMap_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\MarbleNormalMap_astc.pvr"
+Marble.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\Marble.pvr"
+Marble_astc.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Satyr\\Marble_astc.pvr"
+satara_night_scale_0.305_rgb9e5.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\satara_night_scale_0.305_rgb9e5.pvr"
+satara_night_scale_0.305_rgb9e5_Irradiance.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\satara_night_scale_0.305_rgb9e5_Irradiance.pvr"
+pink_sunrise_rgb9e5.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\pink_sunrise_rgb9e5.pvr"
+pink_sunrise_rgb9e5_Irradiance.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\pink_sunrise_rgb9e5_Irradiance.pvr"
+signal_hill_sunrise_scale_0.312_rgb9e5.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\signal_hill_sunrise_scale_0.312_rgb9e5.pvr"
+signal_hill_sunrise_scale_0.312_rgb9e5_Irradiance.pvr RCDATA "D:\\OpenGLES_Code\\Native_SDK\\examples\\assets\\Environments\\signal_hill_sunrise_scale_0.312_rgb9e5_Irradiance.pvr"
+Downsample4x4FragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\Downsample4x4FragShader.fsh.spv"
+Downsample4x4VertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\Downsample4x4VertShader.vsh.spv"
+DualFilterDownSampleFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\DualFilterDownSampleFragShader.fsh.spv"
+DualFilterDownVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\DualFilterDownVertShader.vsh.spv"
+DualFilterUpSampleFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\DualFilterUpSampleFragShader.fsh.spv"
+DualFilterUpSampleMergedFinalPassFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\DualFilterUpSampleMergedFinalPassFragShader.fsh.spv"
+DualFilterUpVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\DualFilterUpVertShader.vsh.spv"
+TentFilterFirstUpSampleFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\TentFilterFirstUpSampleFragShader.fsh.spv"
+TentFilterUpSampleFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\TentFilterUpSampleFragShader.fsh.spv"
+TentFilterUpSampleMergedFinalPassFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\TentFilterUpSampleMergedFinalPassFragShader.fsh.spv"
+TentFilterUpSampleVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\TentFilterUpSampleVertShader.vsh.spv"
+FragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\FragShader.fsh.spv"
+KawaseFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\KawaseFragShader.fsh.spv"
+KawaseVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\KawaseVertShader.vsh.spv"
+PostBloomFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\PostBloomFragShader.fsh.spv"
+PostBloomVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\PostBloomVertShader.vsh.spv"
+VertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\VertShader.vsh.spv"
+SkyboxFragShader.fsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\SkyboxFragShader.fsh.spv"
+SkyboxVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\SkyboxVertShader.vsh.spv"
+GaussianVertShader.vsh.spv RCDATA "D:\\OpenGLES_Code\\Native_SDK\\build\\examples\\Vulkan\\PostProcessing\\GaussianVertShader.vsh.spv"
+
+#endif    // English (United Kingdom) resources
+/////////////////////////////////////////////////////////////////////////////
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

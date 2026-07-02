@@ -1,0 +1,75 @@
+apply plugin: 'com.android.library'
+
+def projectDependencies = ["PVRUtilsVk", "pugixml"]
+
+android {
+
+	namespace "com.powervr.PVRPfx"
+	ndkVersion "29.0.14206865"
+	defaultConfig {
+		minSdkVersion 24
+		targetSdkVersion 33
+		compileSdkVersion 35
+		versionCode 1
+		versionName "1.0"
+		externalNativeBuild {
+			cmake {
+				cppFlags "-fexceptions"
+				arguments "-DANDROID_STL=c++_static", "-DPVR_PREBUILT_DEPENDENCIES=ON", "-DPVR_ENABLE_INSTALL=ON"
+				targets "PVRPfx"
+			}
+		}
+		ndk
+		{
+			abiFilters "$ANDROID_ABI".replace(" ", "").split(",")
+		}
+	}
+	externalNativeBuild {
+		cmake {
+			path "../CMakeLists.txt"
+			version "3.22.1+"
+		}
+	}
+}
+
+
+
+buildscript {
+	repositories {
+		if (project.hasProperty('GRADLE_DEPS_PROXY_URL')) {
+			maven {
+				url "$GRADLE_DEPS_PROXY_URL"
+			}
+		}
+		else {
+			google()
+			mavenCentral()
+		}
+	}
+	dependencies {
+		classpath 'com.android.tools.build:gradle:8.13.0'
+	}
+}
+
+// This block specifies dependencies required to build only the module itself
+dependencies {
+    // Dependency on local binaries
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation project(':PVRShell')
+    implementation project(':PVRUtilsVk')
+    implementation project(':pugixml')
+}
+
+allprojects {
+	repositories {
+		if (project.hasProperty('GRADLE_DEPS_PROXY_URL')) {
+			maven {
+				url "$GRADLE_DEPS_PROXY_URL"
+			}
+		}
+		else {
+			google()
+			mavenCentral()
+		}
+	}
+}
